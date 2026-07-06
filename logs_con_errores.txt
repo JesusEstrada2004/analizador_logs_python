@@ -1,0 +1,7 @@
+[INFO] 2025-01-10 User logged in
+[ERROR] 2025-99-99 Failed to connect to database
+[WARNING] Invalid password attempt
+[DEBUG] 2025-01-11 Debugging process started
+[INFO] 2025-01-12
+This line has no valid format
+[ERROR] 2025-01-13 Server timeout
